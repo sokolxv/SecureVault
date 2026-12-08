@@ -57,7 +57,7 @@
 
 ```bash
 # Скачать последнюю версию
-wget https://github.com/OxRyotooo/SecureVault/releases/latest/download/SecureVault.AppImage
+wget https://github.com/sokolxv/SecureVault/releases/latest/download/SecureVault.AppImage
 
 # Сделать исполняемым
 chmod +x SecureVault.AppImage
@@ -70,7 +70,7 @@ chmod +x SecureVault.AppImage
 
 ```bash
 # Клонировать репозиторий
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 
 # Установить зависимости
@@ -91,7 +91,7 @@ securevault
 
 ```bash
 # Скачать .deb пакет
-wget https://github.com/OxRyotooo/SecureVault/releases/latest/download/securevault.deb
+wget https://github.com/sokolxv/SecureVault/releases/latest/download/securevault.deb
 
 # Установить
 sudo dpkg -i securevault.deb
@@ -108,7 +108,7 @@ sudo apt-get install -f  # исправить зависимости если н
 
 ### Способ 1: Готовый установщик (.exe)
 
-1. Перейдите на [страницу релизов](https://github.com/OxRyotooo/SecureVault/releases/latest)
+1. Перейдите на [страницу релизов](https://github.com/sokolxv/SecureVault/releases/latest)
 2. Скачайте `SecureVault.Setup.exe`
 3. Запустите установщик и следуйте инструкциям
 4. После установки запустите SecureVault из меню Пуск
@@ -117,7 +117,7 @@ sudo apt-get install -f  # исправить зависимости если н
 
 ```powershell
 # Скачать портативную версию
-Invoke-WebRequest -Uri "https://github.com/OxRyotooo/SecureVault/releases/latest/download/SecureVault-portable.exe" -OutFile "SecureVault.exe"
+Invoke-WebRequest -Uri "https://github.com/sokolxv/SecureVault/releases/latest/download/SecureVault-portable.exe" -OutFile "SecureVault.exe"
 
 # Запустить двойным кликом
 .\SecureVault.exe
@@ -126,7 +126,7 @@ Invoke-WebRequest -Uri "https://github.com/OxRyotooo/SecureVault/releases/latest
 ### Способ 3: Через npm
 
 ```cmd
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm start
@@ -140,7 +140,7 @@ npm start
 
 ```bash
 # Клонирование
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 
 # Установка зависимостей
@@ -158,7 +158,7 @@ npm run package
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm run build
@@ -233,7 +233,7 @@ PR и Issues приветствуются!
 
 ```bash
 # Download latest release
-wget https://github.com/OxRyotooo/SecureVault/releases/latest/download/SecureVault.AppImage
+wget https://github.com/sokolxv/SecureVault/releases/latest/download/SecureVault.AppImage
 
 # Make executable
 chmod +x SecureVault.AppImage
@@ -245,7 +245,7 @@ chmod +x SecureVault.AppImage
 ### Method 2: Install via npm
 
 ```bash
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm start
@@ -261,7 +261,7 @@ securevault
 ### Ubuntu/Debian (.deb package)
 
 ```bash
-wget https://github.com/OxRyotooo/SecureVault/releases/latest/download/securevault.deb
+wget https://github.com/sokolxv/SecureVault/releases/latest/download/securevault.deb
 sudo dpkg -i securevault.deb
 sudo apt-get install -f
 ```
@@ -276,7 +276,7 @@ sudo apt-get install -f
 
 ### Method 1: Installer (.exe)
 
-1. Go to [Releases page](https://github.com/OxRyotooo/SecureVault/releases/latest)
+1. Go to [Releases page](https://github.com/sokolxv/SecureVault/releases/latest)
 2. Download `SecureVault.Setup.exe`
 3. Run the installer and follow the wizard
 4. Launch SecureVault from Start Menu
@@ -284,7 +284,7 @@ sudo apt-get install -f
 ### Method 2: Portable version
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/OxRyotooo/SecureVault/releases/latest/download/SecureVault-portable.exe" -OutFile "SecureVault.exe"
+Invoke-WebRequest -Uri "https://github.com/sokolxv/SecureVault/releases/latest/download/SecureVault-portable.exe" -OutFile "SecureVault.exe"
 
 # Double-click to run
 .\SecureVault.exe
@@ -293,7 +293,7 @@ Invoke-WebRequest -Uri "https://github.com/OxRyotooo/SecureVault/releases/latest
 ### Method 3: Via npm
 
 ```cmd
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm start
@@ -306,7 +306,7 @@ npm start
 ### Linux / macOS / WSL
 
 ```bash
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm run build
@@ -317,7 +317,7 @@ npm run package
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/OxRyotooo/SecureVault.git
+git clone https://github.com/sokolxv/SecureVault.git
 cd SecureVault
 npm install
 npm run build
